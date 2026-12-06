@@ -1,0 +1,6 @@
+{
+  "name": "Чуйская областная библиотека — Chuy Library",
+  "description": "Официальный сайт Чуйской областной библиотеки (Chuy Library) в городе Кант, Кыргызстан: отделы, образовательные центры, языковые и IT-курсы, мероприятия и книжный фонд.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

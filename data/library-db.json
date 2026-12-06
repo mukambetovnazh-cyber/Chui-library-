@@ -1,0 +1,546 @@
+{
+  "settings": {
+    "phonePrimary": "+996559348285",
+    "phoneSecondary": "",
+    "email": "",
+    "bookFundTotal": "",
+    "annualReaders": "",
+    "readingRoomsCount": "",
+    "ecatalogUrl": "",
+    "directorNote": {
+      "ky": "",
+      "ru": "",
+      "en": ""
+    }
+  },
+  "courses": [
+    {
+      "id": "course-en-kids",
+      "category": "language",
+      "title": {
+        "ky": "Балдар үчүн англис тили",
+        "ru": "Английский язык для детей",
+        "en": "English for Children"
+      },
+      "description": {
+        "ky": "Оюн форматындагы сабактар, сөз байлыгын өстүрүү, окуу жана баарлашуунун алгачкы көндүмдөрү.",
+        "ru": "Занятия в интерактивной игровой форме, развитие словарного запаса, базовое чтение и разговорная практика.",
+        "en": "Interactive game-based lessons, vocabulary building, early reading, and foundational speaking practice."
+      },
+      "ageGroup": {
+        "ky": "7–11 жаш",
+        "ru": "7–11 лет",
+        "en": "Ages 7–11"
+      },
+      "schedule": {
+        "ky": "Дүйшөмбү / Шаршемби",
+        "ru": "Понедельник / Среда",
+        "en": "Monday / Wednesday"
+      },
+      "image": "/src/assets/images/dept_children_hall_1796286139924.jpg"
+    },
+    {
+      "id": "course-en-teens",
+      "category": "language",
+      "title": {
+        "ky": "Өспүрүмдөр үчүн англис тили",
+        "ru": "Английский язык для подростков",
+        "en": "English for Teenagers"
+      },
+      "description": {
+        "ky": "American Corner базасында грамматиканы бекемдөө, сүйлөшүү клубдары жана эл аралык долбоорлорго даярдануу.",
+        "ru": "Укрепление грамматики, разговорные клубы и подготовка к международным проектам на базе American Corner.",
+        "en": "Grammar mastery, speaking clubs, and international project preparation hosted at American Corner."
+      },
+      "ageGroup": {
+        "ky": "12–17 жаш",
+        "ru": "12–17 лет",
+        "en": "Ages 12–17"
+      },
+      "schedule": {
+        "ky": "Шейшемби / Бейшемби",
+        "ru": "Вторник / Четверг",
+        "en": "Tuesday / Thursday"
+      },
+      "image": "/src/assets/images/dept_american_corner_1796286140963.jpg"
+    },
+    {
+      "id": "course-en-adults",
+      "category": "language",
+      "title": {
+        "ky": "Чоңдор үчүн англис тили",
+        "ru": "Английский язык для взрослых",
+        "en": "English for Adults"
+      },
+      "description": {
+        "ky": "Күндөлүк жана кесиптик баарлашуу, угуу көндүмдөрүн өнүктүрүү жана практикалык диалогдор.",
+        "ru": "Практический английский для работы и повседневного общения, развитие восприятия речи на слух и диалоги.",
+        "en": "Practical English for career and everyday communication, listening comprehension, and real-world dialogues."
+      },
+      "ageGroup": {
+        "ky": "18+ жаш",
+        "ru": "18+ лет",
+        "en": "Ages 18+"
+      },
+      "schedule": {
+        "ky": "Шаршемби / Жума",
+        "ru": "Среда / Пятница",
+        "en": "Wednesday / Friday"
+      },
+      "image": "/src/assets/images/hero_chuy_library_1796286139671.jpg"
+    },
+    {
+      "id": "course-kyrgyz",
+      "category": "language",
+      "title": {
+        "ky": "Кыргыз тили курсу",
+        "ru": "Кыргызский язык",
+        "en": "Kyrgyz Language"
+      },
+      "description": {
+        "ky": "Адабий тил, туура сүйлөө маданияты, кыргыз адабияты жана практикалык баарлашуу сабактары.",
+        "ru": "Изучение государственного языка, культура речи, чтение кыргызской литературы и разговорная практика.",
+        "en": "State language fluency, speaking etiquette, Kyrgyz literature reading, and everyday conversation practice."
+      },
+      "ageGroup": {
+        "ky": "Бардык курактагылар",
+        "ru": "Для всех возрастов",
+        "en": "All Ages"
+      },
+      "schedule": {
+        "ky": "Дүйшөмбү / Бейшемби",
+        "ru": "Понедельник / Четверг",
+        "en": "Monday / Thursday"
+      },
+      "image": "/src/assets/images/dept_manas_ordo_1796286141290.jpg"
+    },
+    {
+      "id": "course-turkish",
+      "category": "language",
+      "title": {
+        "ky": "Түрк тили курсу",
+        "ru": "Турецкий язык",
+        "en": "Turkish Language"
+      },
+      "description": {
+        "ky": "Түрк борборунда тилдин негиздери, окуу, жазуу жана Түркия маданияты менен таанышуу.",
+        "ru": "Основы турецкого языка, чтение, письмо и знакомство с культурой Турции на базе Турецкого центра.",
+        "en": "Foundational Turkish grammar, reading, writing, and cultural exploration at the Turkish Center."
+      },
+      "ageGroup": {
+        "ky": "12+ жаш",
+        "ru": "12+ лет",
+        "en": "Ages 12+"
+      },
+      "schedule": {
+        "ky": "Шейшемби / Жума",
+        "ru": "Вторник / Пятница",
+        "en": "Tuesday / Friday"
+      },
+      "image": "/src/assets/images/event_book_exhibition_1796286141782.jpg"
+    },
+    {
+      "id": "course-russian",
+      "category": "language",
+      "title": {
+        "ky": "Орус тили курсу",
+        "ru": "Русский язык",
+        "en": "Russian Language"
+      },
+      "description": {
+        "ky": "Орус борборунда сабаттуу жазуу, оозеки кепти өнүктүрүү, классикалык жана заманбап адабият.",
+        "ru": "Грамотная письменная и устная речь, разбор классической и современной литературы в Русском центре.",
+        "en": "Literacy, fluent oral expression, and classic and contemporary literature discussions at the Russian Center."
+      },
+      "ageGroup": {
+        "ky": "10+ жаш",
+        "ru": "10+ лет",
+        "en": "Ages 10+"
+      },
+      "schedule": {
+        "ky": "Шаршемби / Жума",
+        "ru": "Среда / Пятница",
+        "en": "Wednesday / Friday"
+      },
+      "image": "/src/assets/images/hero_chuy_library_1796286139671.jpg"
+    },
+    {
+      "id": "course-computer-literacy",
+      "category": "technology",
+      "title": {
+        "ky": "Компьютердик сабаттуулук",
+        "ru": "Компьютерная грамотность",
+        "en": "Computer Literacy"
+      },
+      "description": {
+        "ky": "Документтер менен иштөө, интернет коопсуздугу, электрондук кызматтар жана санариптик көндүмдөр.",
+        "ru": "Работа с документами, безопасность в интернете, электронные сервисы и уверенное владение ПК.",
+        "en": "Office productivity, online safety, digital public services, and practical everyday computer skills."
+      },
+      "ageGroup": {
+        "ky": "10+ жаш жана чоңдор",
+        "ru": "10+ лет и взрослые",
+        "en": "Ages 10+ & Adults"
+      },
+      "schedule": {
+        "ky": "Дүйшөмбү / Шаршемби",
+        "ru": "Понедельник / Среда",
+        "en": "Monday / Wednesday"
+      },
+      "image": "/src/assets/images/course_coding_youth_1796286142356.jpg"
+    },
+    {
+      "id": "course-coding",
+      "category": "technology",
+      "title": {
+        "ky": "Программалоонун негиздери (Coding)",
+        "ru": "Основы программирования (Coding)",
+        "en": "Fundamentals of Coding"
+      },
+      "description": {
+        "ky": "Алгоритмдик ой жүгүртүү, веб-технологиялардын негиздери жана жаштар үчүн практикалык IT-долбоорлор.",
+        "ru": "Алгоритмическое мышление, основы веб-разработки и создание первых практических IT-проектов для молодёжи.",
+        "en": "Algorithmic thinking, web development basics, and hands-on technology project building for youth."
+      },
+      "ageGroup": {
+        "ky": "12–18 жаш",
+        "ru": "12–18 лет",
+        "en": "Ages 12–18"
+      },
+      "schedule": {
+        "ky": "Шейшемби / Бейшемби",
+        "ru": "Вторник / Четверг",
+        "en": "Tuesday / Thursday"
+      },
+      "image": "/src/assets/images/course_coding_youth_1796286142356.jpg"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-technovation",
+      "category": "technovation",
+      "date": "2026-12-12",
+      "title": {
+        "ky": "Technovation Girls Challenge: Канттагы ментордук сессия",
+        "ru": "Technovation Girls Challenge: менторская сессия в Канте",
+        "en": "Technovation Girls Challenge: Kant Mentoring Session"
+      },
+      "description": {
+        "ky": "Кыздар командалары үчүн идеяларды иштеп чыгуу, мобилдик тиркемелердин прототибин түзүү жана презентация даярдоо боюнча практикалык жолугушуу.",
+        "ru": "Практическая встреча для команд девушек по разработке социальных идей, прототипированию мобильных приложений и подготовке питчей.",
+        "en": "Hands-on session for girls teams covering problem discovery, mobile app prototyping, and pitch preparation."
+      },
+      "location": {
+        "ky": "American Corner / IT-мейкиндик",
+        "ru": "American Corner / IT-пространство",
+        "en": "American Corner / Tech Space"
+      },
+      "image": "/src/assets/images/course_coding_youth_1796286142356.jpg"
+    },
+    {
+      "id": "evt-book-exhibition",
+      "category": "exhibition",
+      "date": "2026-12-16",
+      "title": {
+        "ky": "«Кылымдар мурасы»: Китеп көргөзмөсү жана адабий жолугушуу",
+        "ru": "«Наследие веков»: книжная выставка и литературная встреча",
+        "en": "Heritage of Centuries: Book Exhibition & Literary Gathering"
+      },
+      "description": {
+        "ky": "Кыргыз, орус жана англис тилдериндеги жаңы түшкөн китептердин бет ачары, окурмандар менен талкуу жана поэзия кечеси.",
+        "ru": "Обзор новых поступлений на кыргызском, русском и английском языках, открытая дискуссия с читателями и литературные чтения.",
+        "en": "Showcase of new acquisitions in Kyrgyz, Russian, and English alongside open reader discussions and literary readings."
+      },
+      "location": {
+        "ky": "Чоң окуу залы",
+        "ru": "Главный читальный зал",
+        "en": "Main Reading Hall"
+      },
+      "image": "/src/assets/images/event_book_exhibition_1796286141782.jpg"
+    },
+    {
+      "id": "evt-speaking-club",
+      "category": "international",
+      "date": "2026-12-18",
+      "title": {
+        "ky": "American Corner баарлашуу клубу жана жаштар демилгелери",
+        "ru": "Разговорный клуб American Corner и молодёжные инициативы",
+        "en": "American Corner Speaking Club & Youth Initiatives"
+      },
+      "description": {
+        "ky": "Англис тилинде эркин пикир алмашуу, эл аралык билим берүү программалары тууралуу маалымат жана командалык талкуулар.",
+        "ru": "Свободная практика английского языка, знакомство с международными образовательными программами и дискуссионные игры.",
+        "en": "Open English conversation practice, overview of international exchange opportunities, and team discussions."
+      },
+      "location": {
+        "ky": "American Corner, Кант",
+        "ru": "American Corner, Кант",
+        "en": "American Corner, Kant"
+      },
+      "image": "/src/assets/images/dept_american_corner_1796286140963.jpg"
+    },
+    {
+      "id": "evt-manas-readings",
+      "category": "cultural",
+      "date": "2026-12-22",
+      "title": {
+        "ky": "«Манас ордо» бөлүмүндө маданий-агартуучулук жолугушуу",
+        "ru": "Культурно-просветительская встреча в отделе «Манас ордо»",
+        "en": "Cultural Heritage Session at Manas Ordo Department"
+      },
+      "description": {
+        "ky": "Улуттук эпос, руханий баалуулуктар жана жаш окурмандар үчүн атайын окуу программасы боюнча семинар.",
+        "ru": "Тематический семинар, посвящённый эпосу «Манас», национальному культурному наследию и просветительским чтениям для молодёжи.",
+        "en": "Thematic seminar exploring the Epic of Manas, national heritage, and youth cultural reading programs."
+      },
+      "location": {
+        "ky": "«Манас ордо» бөлүмү",
+        "ru": "Отдел «Манас ордо»",
+        "en": "Manas Ordo Department"
+      },
+      "image": "/src/assets/images/dept_manas_ordo_1796286141290.jpg"
+    },
+    {
+      "id": "evt-children-workshop",
+      "category": "workshop",
+      "date": "2026-12-24",
+      "title": {
+        "ky": "Балдар бөлүмүндө чыгармачыл мастер-класс жана окуу сааты",
+        "ru": "Творческий мастер-класс и час чтения в Детском отделе",
+        "en": "Creative Workshop & Story Hour at the Children’s Department"
+      },
+      "description": {
+        "ky": "Бөбөктөр жана мектеп окуучулары үчүн жомокторду көркөм окуу, сүрөт тартуу жана логикалык оюндар.",
+        "ru": "Выразительное чтение сказок, творческое рукоделие и развивающие игры для юных читателей города Кант.",
+        "en": "Expressive storytelling, hands-on arts and crafts, and educational games for young readers in Kant."
+      },
+      "location": {
+        "ky": "Балдар бөлүмү",
+        "ru": "Детский отдел",
+        "en": "Children’s Department"
+      },
+      "image": "/src/assets/images/dept_children_hall_1796286139924.jpg"
+    }
+  ],
+  "books": [
+    {
+      "id": "bk-1",
+      "title": "Жамиля (Jamila)",
+      "author": "Чыңгыз Айтматов",
+      "language": "ky",
+      "category": "fiction",
+      "year": "1958",
+      "shelfCode": "КГ-84-А36",
+      "available": true
+    },
+    {
+      "id": "bk-2",
+      "title": "И дольше века длится день (Кылым карытар бир күн)",
+      "author": "Чингиз Айтматов",
+      "language": "ru",
+      "category": "fiction",
+      "year": "1980",
+      "shelfCode": "Р-84-А36",
+      "available": true
+    },
+    {
+      "id": "bk-3",
+      "title": "Эпос «Манас» (Сагымбай Орозбаковдун варианты боюнча)",
+      "author": "Сагымбай Орозбаков",
+      "language": "ky",
+      "category": "fiction",
+      "year": "2014",
+      "shelfCode": "МО-82-М23",
+      "available": true
+    },
+    {
+      "id": "bk-4",
+      "title": "Биринчи мугалим / Первый учитель",
+      "author": "Чыңгыз Айтматов",
+      "language": "ky",
+      "category": "educational",
+      "year": "1962",
+      "shelfCode": "КГ-84-А36",
+      "available": true
+    },
+    {
+      "id": "bk-5",
+      "title": "Сказки народов Кыргызстана",
+      "author": "Народное творчество",
+      "language": "ru",
+      "category": "children",
+      "year": "2019",
+      "shelfCode": "Д-82-С42",
+      "available": true
+    },
+    {
+      "id": "bk-6",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "language": "en",
+      "category": "fiction",
+      "year": "1960",
+      "shelfCode": "AC-84-L47",
+      "available": true
+    },
+    {
+      "id": "bk-7",
+      "title": "Python Crash Course: A Hands-On Introduction to Programming",
+      "author": "Eric Matthes",
+      "language": "en",
+      "category": "educational",
+      "year": "2023",
+      "shelfCode": "AC-32-M43",
+      "available": true
+    },
+    {
+      "id": "bk-8",
+      "title": "Космос: Персональная история Вселенной",
+      "author": "Карл Саган",
+      "language": "ru",
+      "category": "science",
+      "year": "2018",
+      "shelfCode": "НП-22-С13",
+      "available": true
+    },
+    {
+      "id": "bk-9",
+      "title": "Charlotte’s Web",
+      "author": "E. B. White",
+      "language": "en",
+      "category": "children",
+      "year": "1952",
+      "shelfCode": "AC-Д-W58",
+      "available": true
+    },
+    {
+      "id": "bk-10",
+      "title": "Türkçe Öğreniyorum (Изучаем турецкий язык)",
+      "author": "TÖMER Kolektif",
+      "language": "tr",
+      "category": "educational",
+      "year": "2021",
+      "shelfCode": "ТР-81-Т93",
+      "available": true
+    },
+    {
+      "id": "bk-11",
+      "title": "Краткая история времени",
+      "author": "Стивен Хокинг",
+      "language": "ru",
+      "category": "science",
+      "year": "2020",
+      "shelfCode": "НП-22-Х70",
+      "available": true
+    },
+    {
+      "id": "bk-12",
+      "title": "Махабат дастаны (Ырлар жыйнагы)",
+      "author": "Алыкул Осмонов",
+      "language": "ky",
+      "category": "fiction",
+      "year": "2015",
+      "shelfCode": "КГ-84-О74",
+      "available": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "category": "life",
+      "title": {
+        "ky": "Негизги окуу залындагы күндүзгү иш",
+        "ru": "Будни главного читального зала",
+        "en": "Daily Study in the Main Reading Hall"
+      },
+      "caption": {
+        "ky": "Окурмандар жана студенттер жарык залда билим алууда.",
+        "ru": "Читатели и студенты за работой в светлом читальном пространстве библиотеки.",
+        "en": "Readers and students studying together in the naturally lit reading hall."
+      },
+      "date": "2026-11-18",
+      "image": "/src/assets/images/hero_chuy_library_1796286139671.jpg"
+    },
+    {
+      "id": "gal-2",
+      "category": "children",
+      "title": {
+        "ky": "Балдар бөлүмүндөгү жомок сааты",
+        "ru": "Час чтения в Детском отделе",
+        "en": "Story Hour at the Children’s Department"
+      },
+      "caption": {
+        "ky": "Кичинекей окурмандар китепканачы менен бирге сүрөттүү китептерди окушууда.",
+        "ru": "Юные читатели вместе с библиотекарем знакомятся с иллюстрированными книгами.",
+        "en": "Young readers exploring illustrated storybooks alongside a librarian."
+      },
+      "date": "2026-11-22",
+      "image": "/src/assets/images/dept_children_hall_1796286139924.jpg"
+    },
+    {
+      "id": "gal-3",
+      "category": "international",
+      "title": {
+        "ky": "American Corner жаштар жолугушуусу",
+        "ru": "Занятие молодёжи в American Corner",
+        "en": "Youth Session at American Corner"
+      },
+      "caption": {
+        "ky": "Англис тили клубдары жана эл аралык долбоорлорго даярдык.",
+        "ru": "Разговорная практика и подготовка команд к международным образовательным проектам.",
+        "en": "Speaking practice and collaborative prep for international youth programs."
+      },
+      "date": "2026-11-25",
+      "image": "/src/assets/images/dept_american_corner_1796286140963.jpg"
+    },
+    {
+      "id": "gal-4",
+      "category": "courses",
+      "title": {
+        "ky": "Technovation жана программалоо сабагы",
+        "ru": "Занятие по программированию и Technovation",
+        "en": "Coding & Technovation Workshop"
+      },
+      "caption": {
+        "ky": "Санариптик көндүмдөр жана мобилдик тиркемелерди иштеп чыгуу курсу.",
+        "ru": "Изучение основ программирования и работа над командными технологическими решениями.",
+        "en": "Learning coding fundamentals and building collaborative digital solutions."
+      },
+      "date": "2026-11-28",
+      "image": "/src/assets/images/course_coding_youth_1796286142356.jpg"
+    },
+    {
+      "id": "gal-5",
+      "category": "books",
+      "title": {
+        "ky": "Китеп көргөзмөсү жана адабий семинар",
+        "ru": "Книжная выставка и литературный семинар",
+        "en": "Curated Book Exhibition & Seminar"
+      },
+      "caption": {
+        "ky": "Көп тилдүү китеп фондунун жаңы басылмалары менен таанышуу.",
+        "ru": "Знакомство посетителей с новыми изданиями на кыргызском, русском и английском языках.",
+        "en": "Visitors exploring curated editions in Kyrgyz, Russian, and English."
+      },
+      "date": "2026-11-30",
+      "image": "/src/assets/images/event_book_exhibition_1796286141782.jpg"
+    },
+    {
+      "id": "gal-6",
+      "category": "readers",
+      "title": {
+        "ky": "«Манас ордо» мурас залындагы окурмандар",
+        "ru": "Читатели в зале «Манас ордо»",
+        "en": "Readers at the Manas Ordo Heritage Room"
+      },
+      "caption": {
+        "ky": "Улуттук адабият жана тарыхый басылмалар менен иштөө.",
+        "ru": "Изучение национальной литературы, эпоса «Манас» и культурного наследия.",
+        "en": "Studying national literature, the Epic of Manas, and cultural editions."
+      },
+      "date": "2026-12-01",
+      "image": "/src/assets/images/dept_manas_ordo_1796286141290.jpg"
+    }
+  ],
+  "enrollments": []
+}
